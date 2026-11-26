@@ -1,1 +1,1 @@
-# LN-Info-2.
+# LN-Info-2
